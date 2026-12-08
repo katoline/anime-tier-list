@@ -18,12 +18,12 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@astrojs/cloudflare": "^14.4.9",
+    "@astrojs/cloudflare": "^14.4.10",
     "@astrojs/react": "^7.1.9",
     "@dnd-kit/core": "^6.3.1",
     "@dnd-kit/sortable": "^10.0.0",
     "@dnd-kit/utilities": "^3.2.2",
-    "astro": "^7.4.13",
+    "astro": "^7.4.14",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "workers-og": "^0.0.27"
@@ -35,8 +35,8 @@
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "aws4fetch": "^1.0.20",
-    "playwright": "^1.65.1",
-    "sharp": "^0.35.5",
+    "playwright": "^1.65.2",
+    "sharp": "^0.35.6",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2",
     "wrangler": "^4.169.0"
